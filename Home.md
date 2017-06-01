@@ -2,7 +2,7 @@
 
 A oficina de introdução à [linguagem R](https://cran.r-project.org/) foi criada para abordar os conceitos básicos de organização e visualização de dados, e criação de gráficos usando ggplot2. Em parte, a estrutura usada para a oficina foi baseado em materiais publicados pelo Software Carpentry e a partir de dúvidas e sugestões de cursos e grupos de discussão que participei nesse tempo de maratona acadêmica.
 
-Os dados utilizados serão obtidos do projeto [r-novice-gapminder](https://github.com/smjacques/r-novice-gapminder), que poderão ser aplicados tanto na abordagem ecológica (dinâmica populacional), socioeconômica e geográfica (demografia, distribuição populacional, produto interno bruto e renda per capta).
+Os dados utilizados serão obtidos do projeto [r-novice-gapminder](https://github.com/smjacques/r-novice-gapminder), que poderão ser aplicados tanto na abordagem ecológica (dinâmica populacional), socioeconômica e geográfica (demografia, distribuição populacional, produto interno bruto e renda per capta). Dessa forma, a oficina é familiar a diversas áreas do conhecimento, sendo estimulada uma participação multidisciplinar.
 
 ### Tópicos abordados
 
