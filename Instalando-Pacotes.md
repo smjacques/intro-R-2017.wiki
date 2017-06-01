@@ -15,5 +15,5 @@ Digite "install.package (nome-do-pacote)", como no exemplo abaixo:
 * Clique em "install"  
 ![](https://raw.githubusercontent.com/smjacques/intro-R-2017/master/img/1.png)
 
-*digite o nome do pacote (um por vez) e aguarde o fim da instalação  
+*digite o nome do pacote (um por vez), clique "install" e aguarde o fim da instalação  
 ![](https://raw.githubusercontent.com/smjacques/intro-R-2017/master/img/2.png)
