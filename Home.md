@@ -34,4 +34,5 @@ A instalação deve seguir a seguinte ordem: 1- instalar o arquivo r-cran, 2- in
 * RStudio  
 [Download do RStudio - diferentes versões](https://www.rstudio.com/products/rstudio/download/)  
 
-* Bibliotecas: ggplot2, vegan, ade4
+* Instale os pacotes que iremos utilizar: ggplot2, vegan, ade4
+[Como instalar pacotes](https://github.com/smjacques/intro-R-2017/wiki/Instalando-Pacotes)
