@@ -13,9 +13,6 @@ Os dados utilizados serão obtidos do projeto [r-novice-gapminder](https://githu
 
 * Instalar o R
 * Instalar o RStudio
-* Instalar o git
-* criar uma conta no GitHub
-* É _fortemente_ recomendado trazer dados que esteja trabalhando
 
 Haverá dados para analisar independente se a pessoa traga ou não, porém trabalhar com dados próprios envolve maior familiaridade e identidade com eles que podem facilitar a compreensão dos princípios da linguagem.
 
@@ -26,11 +23,13 @@ Haverá dados para analisar independente se a pessoa traga ou não, porém traba
 * Realizar análises básicas dos dados
 * Usar diferentes gráficos para visualizar os dados (ggplot2)
 
-### O que é necessário ter instalado no computador antes de iniciar?
+### O que é necessário ter instalado no computador antes de iniciar?  
+A instalação deve seguir a seguinte ordem: 1- instalar o arquivo r-cran, 2- instalar o arquivo Rstudio (links abaixo)  
+
 * R  
 [Instalando R no GNU/Linux](https://cran.r-project.org/bin/linux/)  
 [Instalando R no (Mac)OSX](https://cran.r-project.org/bin/macosx/)  
-[Instalando R no windows](https://cran.r-project.org/bin/windows/)  
+[Instalando R no windows](http://cran.fiocruz.br/bin/windows/base/R-3.4.0-win.exe)  
 
 * RStudio  
 [Download do RStudio - diferentes versões](https://www.rstudio.com/products/rstudio/download/)  
