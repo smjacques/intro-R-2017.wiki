@@ -9,21 +9,15 @@ Os dados utilizados serão obtidos do projeto [r-novice-gapminder](https://githu
 * Usar o R para análises e visualização de dados
 
 
-### O que é necessário antes de começar?
+### Topicos abordados
 
-* Instalar o R
-* Instalar o RStudio
-
-Haverá dados para analisar independente se a pessoa traga ou não, porém trabalhar com dados próprios envolve maior familiaridade e identidade com eles que podem facilitar a compreensão dos princípios da linguagem.
-
-## Topicos abordados
-### R
 * Organização e formatação dos dados para análises
 * Importar e exportar dados usando o R
 * Realizar análises básicas dos dados
 * Usar diferentes gráficos para visualizar os dados (ggplot2)
 
-### O que é necessário ter instalado no computador antes de iniciar?  
+## O que é necessário antes de começar?
+### Instalar R, Rstudio e pacotes necessários.
 A instalação deve seguir a seguinte ordem: 1- instalar o arquivo r-cran, 2- instalar o arquivo Rstudio (links abaixo)  
 
 * R  
