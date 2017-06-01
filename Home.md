@@ -8,7 +8,6 @@ Organizar e importar dados usando o R
 Usar o R para análises e visualização de dados
 
 ## O que é necessário antes de começar?
-
 Instalar o R
 Instalar o RStudio
 bibliotecas: ggplot2, vegan, ade4
