@@ -1,8 +1,8 @@
 ### Sobre o OficineiRos
 
-A oficina de introdução à linguagem R foi criada para abordar os conceitos básicos de organização e visualização de dados, e criação de gráficos usando ggplot2. Em parte, os arquivos desenvolvidos para a oficina foi baseado em materiais publicados pelo Software Carpentry e a partir de dúvidas e sugestões de alguns participantes da primeira turma.
+A oficina de introdução à l[linguagem R](https://cran.r-project.org/) foi criada para abordar os conceitos básicos de organização e visualização de dados, e criação de gráficos usando ggplot2. Em parte, os arquivos desenvolvidos para a oficina foi baseado em materiais publicados pelo Software Carpentry e a partir de dúvidas e sugestões de cursos e grupos de discussão que participei nesse tempo de maratona acadêmica.
 
-Os dados utilizados serão obtidos do projeto r-novice-gapminder, que poderão se aplicados tanto na abordagem ecológica (dinâmica populacional), socio-econômica e geográfica (demografia, distribuição populacional, produto interno bruto e renda per capta).
+Os dados utilizados serão obtidos do projeto [r-novice-gapminder](https://github.com/smjacques/r-novice-gapminder), que poderão se aplicados tanto na abordagem ecológica (dinâmica populacional), socioeconômica e geográfica (demografia, distribuição populacional, produto interno bruto e renda per capta).
 
 ### Ao fim da oficina os participantes serão capazes de:
 * Organizar e importar dados usando o R
