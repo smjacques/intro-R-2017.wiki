@@ -35,5 +35,4 @@ Haverá dados para analisar independente se a pessoa traga ou não, porém traba
 * RStudio  
 [Download do RStudio - diferentes versões](https://www.rstudio.com/products/rstudio/download/)  
 
-* Bibliotecas
-bibliotecas: ggplot2, vegan, ade4
+* Bibliotecas: ggplot2, vegan, ade4
