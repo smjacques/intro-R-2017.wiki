@@ -1,4 +1,4 @@
-### Sobre o oficineiRos
+### oficineiRos - Oficina introdutória da Linguagem R
 
 A oficina de introdução à [linguagem R](https://cran.r-project.org/) foi criada para abordar os conceitos básicos de organização e visualização de dados, e criação de gráficos usando ggplot2. Em parte, os arquivos desenvolvidos para a oficina foi baseado em materiais publicados pelo Software Carpentry e a partir de dúvidas e sugestões de cursos e grupos de discussão que participei nesse tempo de maratona acadêmica.
 
