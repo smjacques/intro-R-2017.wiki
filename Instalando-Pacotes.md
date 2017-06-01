@@ -1,6 +1,8 @@
 # Passos para adquirir pacotes  
 Muitas vezes precisamos usar pacotes específicos que não estão presentes por padrão após a instalação do R. Esses pacotes ficarão armazenados na biblioteca e será necessário ativá-los sempre que iniciar o R.
 
+Durante a oficina utilizaremos os pacotes gapminder, ggplot2, vegan e ade4.
+
 Para instalação, é necessário seguir alguns passos. Abaixo descrevo como fazer de duas formas: por comando ou pela interface Rstudio.
 
 ## Usando linha de comando, no R shell
