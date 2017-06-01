@@ -4,17 +4,16 @@ A oficina de introdução à [linguagem R](https://cran.r-project.org/) foi cria
 
 Os dados utilizados serão obtidos do projeto [r-novice-gapminder](https://github.com/smjacques/r-novice-gapminder), que poderão se aplicados tanto na abordagem ecológica (dinâmica populacional), socioeconômica e geográfica (demografia, distribuição populacional, produto interno bruto e renda per capta).
 
-### Ao fim da oficina os participantes serão capazes de:
-* Organizar e importar dados usando o R
-* Usar o R para análises e visualização de dados
-
-
 ### Topicos abordados
 
 * Organização e formatação dos dados para análises
 * Importar e exportar dados usando o R
 * Realizar análises básicas dos dados
 * Usar diferentes gráficos para visualizar os dados (ggplot2)
+
+### Ao fim da oficina os participantes serão capazes de:
+* Organizar e importar dados usando o R
+* Usar o R para análises e visualização de dados
 
 ## O que é necessário antes de começar?
 ### Instalar R, Rstudio e pacotes necessários.
