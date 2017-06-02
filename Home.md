@@ -25,7 +25,7 @@ A instalação deve seguir a seguinte ordem: 1- instalar o arquivo r-cran, 2- in
 [Instalando R no windows](http://cran.fiocruz.br/bin/windows/base/R-3.4.0-win.exe)  
 
 * RStudio  
-[Download do RStudio - diferentes versões](https://www.rstudio.com/products/rstudio/download/)  
+[Download do RStudio - todos os sistemas operacionais](https://www.rstudio.com/products/rstudio/download/)  
 
 * Instale os pacotes que iremos utilizar: gapminder, ggplot2, vegan e ade4  
 [Como instalar pacotes](https://github.com/smjacques/intro-R-2017/wiki/Instalando-Pacotes)
