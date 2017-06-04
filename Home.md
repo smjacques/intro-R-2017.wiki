@@ -7,7 +7,7 @@ Os dados utilizados serão obtidos do projeto [r-novice-gapminder](https://githu
 ### Tópicos abordados
 
 * Organização e formatação dos dados para análises
-* Importar e exportar dados usando o R
+* Criar, importar e exportar dados usando o R
 * Realizar análises básicas dos dados
 * Usar diferentes gráficos para visualizar os dados (ggplot2)
 
