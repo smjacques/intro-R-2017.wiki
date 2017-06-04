@@ -13,7 +13,7 @@ Os dados utilizados serão obtidos do projeto [r-novice-gapminder](https://githu
 
 ### Ao fim da oficina os participantes serão capazes de:
 * Organizar e importar dados usando o R
-* Usar o R para análises e visualização de dados
+* Usar o R para análises e visualização básica dos dados
 
 ## O que é necessário antes de começar?
 ### Instalar R, Rstudio e pacotes necessários.
