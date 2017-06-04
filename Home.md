@@ -7,12 +7,12 @@ Os dados utilizados serão obtidos do projeto [r-novice-gapminder](https://githu
 ### Tópicos abordados
 
 * Organização e formatação dos dados para análises
-* Criar, importar e exportar dados usando o R
+* Como importar e exportar dados usando o R
 * Realizar análises básicas dos dados
 * Usar diferentes gráficos para visualizar os dados (ggplot2)
 
 ### Ao fim da oficina os participantes serão capazes de:
-* Organizar e importar dados usando o R
+* Criar, organizar e importar dados usando o R
 * Usar o R para análises e visualização básica dos dados
 
 ## O que é necessário antes de começar?
